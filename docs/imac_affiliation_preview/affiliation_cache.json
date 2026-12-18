@@ -55,6 +55,15 @@
     "source": "PDF checked",
     "status": "unverified"
   },
+  "doi:10.1007/978-981-96-1737-1_2": {
+    "arxiv_id": "",
+    "cache_version": 4,
+    "checked_at": "2026-12-18T17:43:30.179624+00:00",
+    "evidence": "Institute of Multi-messenger Astrophysics and Cosmology, Missouri University of Science and Technology, Rolla, MO, USA",
+    "evidence_url": "https://openalex.org/W4409370624",
+    "source": "OpenAlex",
+    "status": "verified"
+  },
   "doi:10.1088/1361-6382/ab685e": {
     "arxiv_id": "1908.11170",
     "cache_version": 4,
