@@ -572,7 +572,7 @@
   "ads:2025gwsm.book...13C": {
     "et_al": false,
     "first_author": "Cavaglià",
-    "source": "historic IMAC CSV"
+    "source": "NASA ADS"
   },
   "ads:2026AJ....171..318M": {
     "et_al": true,
@@ -827,7 +827,7 @@
   "doi:10.1007/978-981-96-1737-1_2": {
     "et_al": false,
     "first_author": "Cavaglià",
-    "source": "historic IMAC CSV"
+    "source": "NASA ADS"
   },
   "doi:10.1007/s41114-024-00055-8": {
     "et_al": true,
@@ -1757,7 +1757,7 @@
   "title:asimpleselfsimilaritybasedunsupervisednoisemonitorforgravitationalwavedetectors": {
     "et_al": false,
     "first_author": "Cavaglià",
-    "source": "historic IMAC CSV"
+    "source": "NASA ADS"
   },
   "title:bayesianrealtimeclassificationofmultimessengerelectromagneticandgravitationalwaveobservations": {
     "et_al": true,
