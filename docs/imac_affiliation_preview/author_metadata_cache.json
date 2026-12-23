@@ -574,6 +574,11 @@
     "first_author": "Cavaglià",
     "source": "NASA ADS"
   },
+  "ads:2025nsf....2511145S": {
+    "et_al": false,
+    "first_author": "Saito",
+    "source": "NASA ADS"
+  },
   "ads:2026AJ....171..318M": {
     "et_al": true,
     "first_author": "Mukae",
@@ -694,6 +699,11 @@
     "first_author": "Abac",
     "source": "NASA ADS"
   },
+  "ads:2026SPIE14145E..3WC": {
+    "et_al": true,
+    "first_author": "Content",
+    "source": "NASA ADS"
+  },
   "ads:2026arXiv260116761B": {
     "et_al": true,
     "first_author": "Beutler",
@@ -811,7 +821,7 @@
   },
   "ads:2026arXiv260823477T": {
     "et_al": true,
-    "first_author": "The LIGO Scientific Collaboration",
+    "first_author": "Abac",
     "source": "NASA ADS"
   },
   "ads:2026arXiv260916134M": {
@@ -822,6 +832,31 @@
   "ads:2026arXiv261020276T": {
     "et_al": true,
     "first_author": "The LIGO Scientific Collaboration",
+    "source": "NASA ADS"
+  },
+  "ads:2026arXiv261029591M": {
+    "et_al": true,
+    "first_author": "Moon",
+    "source": "NASA ADS"
+  },
+  "ads:2026arXiv261202609N": {
+    "et_al": true,
+    "first_author": "Nandi",
+    "source": "NASA ADS"
+  },
+  "ads:2026arXiv261231550S": {
+    "et_al": true,
+    "first_author": "Sun",
+    "source": "NASA ADS"
+  },
+  "ads:2026arXiv261235443S": {
+    "et_al": true,
+    "first_author": "Sun",
+    "source": "NASA ADS"
+  },
+  "ads:2026arXiv261235838C": {
+    "et_al": true,
+    "first_author": "Chowdhary Nagam",
     "source": "NASA ADS"
   },
   "doi:10.1007/978-981-96-1737-1_2": {
@@ -1190,6 +1225,11 @@
     "source": "historic IMAC CSV"
   },
   "doi:10.1117/12.3017865": {
+    "et_al": true,
+    "first_author": "Content",
+    "source": "NASA ADS"
+  },
+  "doi:10.1117/12.3105851": {
     "et_al": true,
     "first_author": "Content",
     "source": "NASA ADS"
@@ -1631,7 +1671,7 @@
   },
   "doi:10.48550/arxiv.2608.23477": {
     "et_al": true,
-    "first_author": "The LIGO Scientific Collaboration",
+    "first_author": "Abac",
     "source": "NASA ADS"
   },
   "doi:10.48550/arxiv.2609.16134": {
@@ -1642,6 +1682,16 @@
   "doi:10.48550/arxiv.2610.20276": {
     "et_al": true,
     "first_author": "The LIGO Scientific Collaboration",
+    "source": "NASA ADS"
+  },
+  "doi:10.48550/arxiv.2610.29591": {
+    "et_al": true,
+    "first_author": "Moon",
+    "source": "NASA ADS"
+  },
+  "doi:10.48550/arxiv.2612.02609": {
+    "et_al": true,
+    "first_author": "Nandi",
     "source": "NASA ADS"
   },
   "title:absorptiontroughsoflyalphaemittersinhetdex": {
@@ -1919,6 +1969,11 @@
     "first_author": "Sugiyama",
     "source": "NASA ADS"
   },
+  "title:frozeninsizerestframenearinfraredsizeevolutionofquiescentandstarforminggalaxiessinceredshiftz4withjwst": {
+    "et_al": true,
+    "first_author": "Nandi",
+    "source": "NASA ADS"
+  },
   "title:galaxyclusteringinthemiratitanuniverseiemulatorsfortheredshiftspacegalaxycorrelationfunctionandgalaxygalaxylensing": {
     "et_al": true,
     "first_author": "Kwan",
@@ -2079,6 +2134,11 @@
     "first_author": "The LIGO Scientific Collaboration",
     "source": "NASA ADS"
   },
+  "title:hetdexoiigalaxiesatzle048growthofstructuresfrompowerspectrummultipoles": {
+    "et_al": true,
+    "first_author": "Moon",
+    "source": "NASA ADS"
+  },
   "title:hetdexoiigalaxiesatzle048volumelimitedsamplesandtheirpowerspectra": {
     "et_al": true,
     "first_author": "Moon",
@@ -2134,6 +2194,11 @@
     "first_author": "Mogushi",
     "source": "NASA ADS"
   },
+  "title:jointpredictionofhalphalineemissionandcontinuummapsforthenancygraceromanspacetelescopeviaconditionalgenerativeadversarialnetworks": {
+    "et_al": true,
+    "first_author": "Chowdhary Nagam",
+    "source": "NASA ADS"
+  },
   "title:lagrangiandisplacementfieldestimatorsincosmology": {
     "et_al": true,
     "first_author": "Ota",
@@ -2169,6 +2234,11 @@
     "first_author": "Lujan Niemeyer",
     "source": "NASA ADS"
   },
+  "title:lymanalphaintensitymappinginthehobbyeberlytelescopedarkenergyexperiment": {
+    "et_al": false,
+    "first_author": "Saito",
+    "source": "NASA ADS"
+  },
   "title:mitigatingtheimpactoffiberassignmentonclusteringmeasurementsfromdeepgalaxyredshiftsurveys": {
     "et_al": true,
     "first_author": "Sunayama",
@@ -2192,6 +2262,16 @@
   "title:modelingspuriousforcesonthelisaspacecraftacrossafullsolarcycle": {
     "et_al": true,
     "first_author": "Frank",
+    "source": "NASA ADS"
+  },
+  "title:nancygraceromanspacetelescopeafirstlookatthenumberdensityoflittlereddotsatzapprox22and16": {
+    "et_al": true,
+    "first_author": "Sun",
+    "source": "NASA ADS"
+  },
+  "title:nancygraceromanspacetelescopefirstlookatthespectroscopicdataandearlyscienceresultsfromcommissioning": {
+    "et_al": true,
+    "first_author": "Sun",
     "source": "NASA ADS"
   },
   "title:narrowbandsearchesforcontinuousandlongdurationtransientgravitationalwavesfromknownpulsarsintheligovirgothirdobservingrun": {
@@ -2469,6 +2549,11 @@
     "first_author": "Content",
     "source": "NASA ADS"
   },
+  "title:sirmosopticaldesignnirspectroscopyof100milliongalaxiesat1z4andr1300": {
+    "et_al": true,
+    "first_author": "Content",
+    "source": "NASA ADS"
+  },
   "title:spuriousaccelerationnoiseonthelisaspacecraftduetosolaractivity": {
     "et_al": true,
     "first_author": "Frank",
@@ -2556,7 +2641,7 @@
   },
   "title:updatedupperlimitsontheisotropicgravitationalwavebackgroundfromligovirgoandkagradatathroughapril2025": {
     "et_al": true,
-    "first_author": "The LIGO Scientific Collaboration",
+    "first_author": "Abac",
     "source": "NASA ADS"
   },
   "title:upperlimitsontheisotropicgravitationalwavebackgroundfromadvancedligoandadvancedvirgotextquoterightsthirdobservingrun": {
