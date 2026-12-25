@@ -4,13 +4,13 @@
   "published_articles": 139,
   "ads_citations": 28340,
   "papers_with_ads_data": 130,
-  "unresolved_affiliations": 1,
+  "unresolved_affiliations": 3,
   "preliminary": true,
   "verification_statuses": {
     "verified": 194,
-    "needs_review": 1,
+    "needs_review": 3,
     "excluded": 41
   },
   "summary": "IMAC published a total of 139 articles cited a total of 28,340 times (according to NASA ADS)",
-  "note": "2019\u20132026; verified institutional affiliations. ADS citation counts available for 130/139 articles. PRELIMINARY: 1 publications remain unresolved. Citation counts are cumulative to date."
+  "note": "2019\u20132026; verified institutional affiliations. ADS citation counts available for 130/139 articles. PRELIMINARY: 3 publications remain unresolved. Citation counts are cumulative to date."
 }

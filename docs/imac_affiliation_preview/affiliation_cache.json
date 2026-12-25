@@ -1,4 +1,22 @@
 {
+  "ads:2021PhDT........77K": {
+    "arxiv_id": "",
+    "cache_version": 4,
+    "checked_at": "2026-12-25T18:43:40.136920+00:00",
+    "evidence": "No usable source found",
+    "evidence_url": "",
+    "source": "retrieval",
+    "status": "needs_review"
+  },
+  "ads:2025yCat..19430177M": {
+    "arxiv_id": "",
+    "cache_version": 4,
+    "checked_at": "2026-12-25T18:43:36.937316+00:00",
+    "evidence": "No usable source found",
+    "evidence_url": "",
+    "source": "retrieval",
+    "status": "needs_review"
+  },
   "ads:2026arXiv261231550S": {
     "arxiv_id": "2612.31550",
     "cache_version": 4,
@@ -748,6 +766,15 @@
     "checked_at": "2026-12-23T18:59:48.889847+00:00",
     "evidence": "Institute for Multi-messenger Astrophysics and Cosmology, Department of Physics, Missouri University of Science and Technology, 1315 N. Pine Street, Rolla, MO 65409, USA",
     "evidence_url": "https://arxiv.org/pdf/2612.02609#page=1",
+    "source": "PDF affiliation",
+    "status": "verified"
+  },
+  "doi:10.48550/arxiv.2612.35838": {
+    "arxiv_id": "2612.35838",
+    "cache_version": 4,
+    "checked_at": "2026-12-25T18:43:33.670147+00:00",
+    "evidence": "Institute for Multi-messenger Astrophysics and Cosmology, Department of Physics, Missouri University of Science and Technology, 1315 N Pine Street, Rolla, MO 65409, USADec 5Department of Physics, Southern Methodist University, Dallas, TX 75205, USA",
+    "evidence_url": "https://arxiv.org/pdf/2612.35838#page=1",
     "source": "PDF affiliation",
     "status": "verified"
   },
